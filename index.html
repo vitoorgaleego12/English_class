@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Progresso e Revisão</title>
+    <!-- Chamada do CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Progress Test & Review Activity</h1>
+
+        <div class="section">
+            <h2>9 Progress Test</h2>
+
+            <div class="question-group">
+                <h3>Working with words: Match the words to the comments 1-5.</h3>
+                <p>Words: Service, choice, technology, price, location</p>
+                <ol>
+                    <li>'They are similar. I paid about the same at both shops.'
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-1')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-1">**price**</div>
+                    </li>
+                    <li>'This hotel is great. If you want something, they bring it to your room immediately.'
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-2')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-2">**service**</div>
+                    </li>
+                    <li>'It's easy to get there by car and there's lots of parking.'
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-3')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-3">**location**</div>
+                    </li>
+                    <li>'There are so many different brands on the shelves. I never know which one to buy!'
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-4')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-4">**choice**</div>
+                    </li>
+                    <li>'The only problem is that after a year it's out-of-date and you have to buy a newer version.'
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-5')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-5">**technology**</div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="question-group">
+                <h3>Working with words: Match 6-12 to a-g to make sentences.</h3>
+                <ul class="match-list">
+                    <li>6 We offer our customers a wide...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-6')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-6">c) **range of products.**</div>
+                    </li>
+                    <li>7 This is the most up-to-date...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-7')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-7">a) **piece of technology on the market.**</div>
+                    </li>
+                    <li>8 Our new headquarters are in a really good...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-8')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-8">g) **location.**</div>
+                    </li>
+                    <li>9 The staff here aren't very...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-9')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-9">e) **friendly, are they?**</div>
+                    </li>
+                    <li>10 I'd like a fast...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-10')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-10">b) **delivery time, please.**</div>
+                    </li>
+                    <li>11 It's a high...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-11')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-11">f) **quality car at a low price.**</div>
+                    </li>
+                    <li>12 Your new prices are...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-12')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-12">d) **high. Can you explain why?**</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="question-group">
+                <h3>Language at work: Complete these conversations with the comparative form of the adjectives.</h3>
+                <h4>Conversation 1</h4>
+                <ol start="13">
+                    <li>A Can I have a ______ (good) price, please?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-13')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-13">**better**</div>
+                    </li>
+                    <li>B Well, we can offer you a ______ (low) price on the discs.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-14')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-14">**lower**</div>
+                    </li>
+                    <li>A What about the printers? They are ______ (expensive) than your competitor's down the road.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-15')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-15">**more expensive**</div>
+                    </li>
+                    <li>B I'm afraid I can't give you a discount on the printers. The quality of these is ______ (high) than any others on the market.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-16')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-16">**higher**</div>
+                    </li>
+                </ol>
+                <h4>Conversation 2</h4>
+                <ol start="17">
+                    <li>A I order all my books on the Internet now. It's ______ (easy) than going to the shop.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-17')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-17">**easier**</div>
+                    </li>
+                    <li>B But the service is ______ (bad) if you buy online. It's ______ (difficult) to speak to somebody if you have a problem.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-18')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-18">**worse**</div>
+                    </li>
+                    <li>(continuação) It's ______ (difficult) to speak to somebody if you have a problem.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-19')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-19">**more difficult**</div>
+                    </li>
+                    <li>A That's true, but the Internet offers a ______ (up-to-date) service.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-20')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-20">**more up-to-date**</div>
+                    </li>
+                    <li>Also, you have a ______ (wide) selection with a website and the books are usually ______ (cheap).
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-21')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-21">**wider**</div>
+                    </li>
+                    <li>(continuação) and the books are usually ______ (cheap).
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-22')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-22">**cheaper**</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>Business communication: Complete these sentences with the missing words.</h3>
+                <ol start="23">
+                    <li>These are the same price so what's the d______?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-23')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-23">**difference**</div>
+                    </li>
+                    <li>The prices in the two shops are s______ but the quality is different.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-24')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-24">**similar**</div>
+                    </li>
+                    <li>Did you receive the two quotes? How do they c______?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-25')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-25">**compare**</div>
+                    </li>
+                    <li>The a______ of English lessons online is that you can study any time.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-26')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-26">**advantage**</div>
+                    </li>
+                    <li>The d______ of English lessons online is that you don't meet your teacher.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-27')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-27">**disadvantage**</div>
+                    </li>
+                    <li>Their quote is lower. Let's c______ them.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-28')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-28">**choose**</div>
+                    </li>
+                    <li>This o______ better than that one.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-29')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-29">**offers**</div>
+                    </li>
+                    <li>I think I p______ this hotel. It's bigger.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-9-30')">Ver Resposta</button>
+                        <div class="answer" id="ans-9-30">**prefer**</div>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="section">
+            <h2>10 Progress Test</h2>
+
+            <div class="question-group">
+                <h3>Working with words: Match 1-9 to a-i to form questions.</h3>
+                <ul class="match-list">
+                    <li>1 How often do you attend...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-1')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-1">f) **meetings?**</div>
+                    </li>
+                    <li>2 Is that your final...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-2')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-2">e) **decision?**</div>
+                    </li>
+                    <li>3 Do you like to work...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-3')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-3">b) **in a team?**</div>
+                    </li>
+                    <li>4 Is it a very big...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-4')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-4">h) **idea?**</div>
+                    </li>
+                    <li>5 Did you find...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-5')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-5">i) **a solution?**</div>
+                    </li>
+                    <li>6 How good is your team at developing...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-6')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-6">d) **new ideas?**</div>
+                    </li>
+                    <li>7 When can we make...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-7')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-7">g) **a decision about this?**</div>
+                    </li>
+                    <li>8 Is that a good...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-8')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-8">h) **idea?** (Repetição no original, mas 'h' é a melhor opção)</div>
+                    </li>
+                    <li>9 Why can't you solve...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-9')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-9">c) **the problem?**</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="question-group">
+                <h3>Language at work: Present Continuous - Present (P) or Future (F)?</h3>
+                <ol start="10">
+                    <li>A Hello, I **10'm calling** about my late delivery.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-10')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-10">**P** (Present)</div>
+                    </li>
+                    <li>B I'm sorry, who **11's speaking**?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-11')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-11">**P** (Present)</div>
+                    </li>
+                    <li>A This is Nicola Havers of HVS. We **12're still having** problems with deliveries from you.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-12')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-12">**P** (Present, *ongoing*)</div>
+                    </li>
+                    <li>B First of all, what **13 are you waiting** for at the moment?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-13')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-13">**P** (Present)</div>
+                    </li>
+                    <li>B Oh yes, I know. We **14're bringing** them next week,
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-14')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-14">**F** (Future arrangement)</div>
+                    </li>
+                    <li>A But why **15 aren't you delivering** them this week?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-15')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-15">**F** (Future arrangement)</div>
+                    </li>
+                    <li>B They **16're waiting** in our Cardiff warehouse, but our delivery driver is off sick.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-16')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-16">**P** (Present)</div>
+                    </li>
+                    <li>A When **17's he coming** back? Do you know?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-17')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-17">**F** (Future arrangement/plan)</div>
+                    </li>
+                    <li>A This morning's better. I **18'm going out** after midday.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-18')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-18">**F** (Future arrangement)</div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="question-group">
+                <h3>Language at work: Underline the correct answer (Superlative/Comparative/Adjective).</h3>
+                <ol start="19">
+                    <li>That's the most expensive / **expensivest** restaurant in town.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-19')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-19">**most expensive**</div>
+                    </li>
+                    <li>These new components are **better** / best **than** the old ones.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-20')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-20">**better**</div>
+                    </li>
+                    <li>I don't think the problem we have in the factory is very **big** / bigger.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-21')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-21">**big**</div>
+                    </li>
+                    <li>Our company has the high / **highest** turnover in the industry.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-22')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-22">**highest**</div>
+                    </li>
+                    <li>The worse / **worst** problem we have is that staff are leaving.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-23')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-23">**worst**</div>
+                    </li>
+                    <li>It's the more / **most** up-to-date technology on the market.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-24')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-24">**most**</div>
+                    </li>
+                    <li>Is there an **easier** / easiest solution than this one?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-25')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-25">**easier**</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>Business communication: Replace 26-30 in the conversation with the letter of the equivalent expression (a-e).</h3>
+                <p>Equivalents: a) 's your opinion, b) 'm not so sure, c) we should, d) that's true, e) I think</p>
+                <ol start="26">
+                    <li>So, what **26 do you think**?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-26')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-26">a) **'s your opinion**</div>
+                    </li>
+                    <li>**27 In my opinion** it's a salary problem.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-27')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-27">e) **I think**</div>
+                    </li>
+                    <li>**I think 28 it's a good idea** to increase pay.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-28')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-28">c) **we should**</div>
+                    </li>
+                    <li>Sorry, but **29 I don't agree**.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-29')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-29">b) **'m not so sure**</div>
+                    </li>
+                    <li>Yes, **30 I agree**.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-10-30')">Ver Resposta</button>
+                        <div class="answer" id="ans-10-30">d) **that's true**</div>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="section">
+            <h2>Review Activity 2/2025</h2>
+
+            <div class="question-group">
+                <h3>Vocabulary: Complete these sentences with words from the list.</h3>
+                <p>Words: **develop, charge, check, responsible, plan, deal**</p>
+                <ol>
+                    <li>Sorry, can you __________________ with this? I don’t have time.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-1')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-1">**deal**</div>
+                    </li>
+                    <li>In R&D we __________________ new ideas from the planning stage through to testing for production.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-2')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-2">**develop**</div>
+                    </li>
+                    <li>How many people are you in __________________ of?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-3')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-3">**charge**</div>
+                    </li>
+                    <li>I’m not sure if this is correct. Can you __________________ it for me?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-4')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-4">**check**</div>
+                    </li>
+                    <li>I’m the Finance Director so I’m __________________ for all the money coming in and out.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-5')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-5">**responsible**</div>
+                    </li>
+                    <li>We __________________ to launch this product at the beginning of next year.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-6')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-6">**plan**</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>Vocabulary: Complete the sentences with one word from the list.</h3>
+                <p>Words: **careful, imaginative, practical, friendly, energetic, experienced, focused**</p>
+                <ol start="7">
+                    <li>She’s so __________________. When does she take a break?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-7')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-7">**energetic**</div>
+                    </li>
+                    <li>We need na __________________ and creative person for this job.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-8')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-8">**imaginative**</div>
+                    </li>
+                    <li>Mike is very __________________ and can deal with any problem.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-9')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-9">**practical**</div>
+                    </li>
+                    <li>Details in R&D are important so our staff are very __________________.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-10')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-10">**careful**</div>
+                    </li>
+                    <li>She’s __________________ and easy to talk.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-11')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-11">**friendly**</div>
+                    </li>
+                    <li>You need to be __________________ on your job in the factory with all the dangerous machinery.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-12')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-12">**focused**</div>
+                    </li>
+                    <li>Jim left school and joined the company. He’s very __________________ in every part of the production process.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-13')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-13">**experienced**</div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="question-group">
+                <h3>Vocabulary: Put these words in the right order to make sentences.</h3>
+                <ol start="14">
+                    <li>good / at / managing / I’m / people.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-14')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-14">**I’m good at managing people.**</div>
+                    </li>
+                    <li>have / in / diploma / I / a / Economics.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-15')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-15">**I have a diploma in Economics.**</div>
+                    </li>
+                    <li>sales / has / of / experience / a / she / in / lot
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-16')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-16">**She has a lot of experience in sales.**</div>
+                    </li>
+                    <li>very / at / isn’t / he / checking / good
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-17')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-17">**He isn’t very good at checking.**</div>
+                    </li>
+                    <li>have / qualifications / business / they / don’t / any / in
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-18')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-18">**They don’t have any qualifications in business.**</div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="question-group">
+                <h3>Vocabulary: Complete with one of the following departments.</h3>
+                <p>Departments: **Human Resources, IT, Logistics, R&D, Production, Finance, Customer Services, Marketing**</p>
+                <ol start="19">
+                    <li>_____________________ manages computer systems in the company.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-19')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-19">**IT**</div>
+                    </li>
+                    <li>I work in _____________________ so a lot of my work is about finding new staff.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-20')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-20">**Human Resources**</div>
+                    </li>
+                    <li>Can you call _____________________ and ask if the new machinery is ready for the factory?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-21')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-21">**Production**</div>
+                    </li>
+                    <li>My order was late so I called _____________________.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-22')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-22">**Logistics** (ou Customer Services, dependendo do contexto da empresa)</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>GRAMMAR: Match 1-9 to a-i to make sentences (Prepositions/Directions).</h3>
+                <ul class="match-list">
+                    <li>1. The MD’s office is between...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-23')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-23">i) **the Finance Director’s office and the conference room – it’s easy to find.**</div>
+                    </li>
+                    <li>2. Is your office next...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-24')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-24">h) **to the reception area?**</div>
+                    </li>
+                    <li>3. The factory is in...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-25')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-25">a) **front of the car park.**</div>
+                    </li>
+                    <li>4. Walk up these...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-26')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-26">b) **stairs, and the toilets are there.**</div>
+                    </li>
+                    <li>5. Drive...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-27')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-27">d) **along this road to the end and turn right.**</div>
+                    </li>
+                    <li>6. Take the lift, the cafeteria is on...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-28')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-28">e) **the third floor.**</div>
+                    </li>
+                    <li>7. You need to go past...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-29')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-29">f) **the coffee lounge – the meeting room is at the end of the corridor.**</div>
+                    </li>
+                    <li>8. Take the lift down one floor, the coffee machine is...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-30')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-30">c) **below my office.**</div>
+                    </li>
+                    <li>9. Turn...
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-31')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-31">g) **left and then look for the sign to the car park.**</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="question-group">
+                <h3>GRAMMAR: Complete this conversation with the present continuous form of the verbs in brackets.</h3>
+                <ol start="32">
+                    <li>What __________________ (you / work) on ?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-32')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-32">**are you working**</div>
+                    </li>
+                    <li>My company __________________ (build) a new tower in the center of London.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-33')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-33">**is building**</div>
+                    </li>
+                    <li>So __________________ (they / employ ) more people for the contract?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-34')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-34">**are they employing**</div>
+                    </li>
+                    <li>No, they __________________ (not / be ).
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-35')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-35">**are not being** (ou 'aren't being')</div>
+                    </li>
+                    <li>But we __________________ (interview) more people to work on another project in Germany at the moment.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-36')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-36">**are interviewing** (ou 're interviewing')</div>
+                    </li>
+                    <li>Why __________________ (you / ask) __________________ (you / leaving ) your current employer?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-37')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-37">**are you asking** / **Are you leaving**</div>
+                    </li>
+                    <li>I __________________ (currently / finish) one more contract with them but I __________________ (not / do) anything after that.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-38')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-38">**am currently finishing** / **am not doing** (ou 'm not doing')</div>
+                    </li>
+                    <li>We __________________ (have) a meeting today about it.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-39')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-39">**are having** (ou 're having')</div>
+                    </li>
+                    <li>I’ll tell my boss that you __________________ (look) for a job.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-40')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-40">**are looking** (ou 're looking')</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>COMMUNICATION: Complete the three conversation with the expressions in the table.</h3>
+                <p>Words: **can you sign, in charge of, right down, Would you like, I have an appointment, Let me introduce, show you round, that’s, This is your, Nice to meet you, please take a**</p>
+                <h4>Conversation 1</h4>
+                <ol start="41">
+                    <li>Rafael: Good morning. ________________ with Natasha Grant.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-41')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-41">**I have an appointment**</div>
+                    </li>
+                    <li>Receptionist: Certainly. _________________ here, please?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-42')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-42">**Can you sign**</div>
+                    </li>
+                    <li>Receptionist: ________________ visitor’s pass. Now, _____________ seat.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-43')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-43">**This is your** / **please take a**</div>
+                    </li>
+                    <li>Ms Grant will be __________________.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-44')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-44">**right down** (Aguardando)</div>
+                    </li>
+                </ol>
+                <h4>Conversation 2</h4>
+                <ol start="45">
+                    <li>Rafael: Hi Natasha. __________________ again.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-45')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-45">**Nice to meet you**</div>
+                    </li>
+                    <li>__________________ a coffee first.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-46')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-46">**Would you like**</div>
+                    </li>
+                    <li>OK. Let me __________________ first.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-47')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-47">**show you round**</div>
+                    </li>
+                </ol>
+                <h4>Conversation 3</h4>
+                <ol start="48">
+                    <li>Natasha: So, this is Design and __________ the area for programming.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-48')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-48">**that’s**</div>
+                    </li>
+                    <li>And we have about tem freelancers at the moment. __________ you to Bryan.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-49')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-49">**Let me introduce**</div>
+                    </li>
+                    <li>He’s ______________ our IT section.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-50')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-50">**in charge of**</div>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="question-group">
+                <h3>COMMUNICATION: Replace the expressions in italics so that the meaning stays the same.</h3>
+                <p>Equivalents: 1. Are you free, 2. We need to meet, 3. Twelve o’clock, 4. Is fine, 5. I’m busy, 6. good, 7. When</p>
+                <ul class="match-list">
+                    <li>I’d like to meet about the interviews. (I’d like to meet é substituído por...)
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-51')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-51">**2. We need to meet** (Mais provável, embora menos direto)</div>
+                    </li>
+                    <li>Sure. Is tomorrow **OK** for you?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-52')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-52">**6. good**</div>
+                    </li>
+                    <li>**What time are you free**?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-53')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-53">**7. When** / **1. Are you free**</div>
+                    </li>
+                    <li>Can we meet at **midday**?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-54')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-54">**3. Twelve o’clock**</div>
+                    </li>
+                    <li>Sorry, I **can’t meet** then but the morning is good.
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-55')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-55">**5. I’m busy**</div>
+                    </li>
+                    <li>OK. Is nine forty-five **OK**?
+                        <button class="toggle-btn" onclick="toggleAnswer('ans-rev-56')">Ver Resposta</button>
+                        <div class="answer" id="ans-rev-56">**4. Is fine** (No contexto de "Yes, is nine forty-five OK? - Yes, nine forty-five is fine")</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
